@@ -28,13 +28,11 @@ Los objetivos personales aproximados se guardan en `nutritionTargets`, por raci�
 
 ## Porridge de desayuno
 
-Segunda receta: cantidades guardadas por ración (30 g de avena, 180 g de leche, 100 g de arándanos, 10 g de miel, 10 g de colágeno, 5 g de creatina, 10 g de eritritol, 5 g de canela y 125 g de requesón), con 4 raciones por defecto. Objetivo propio aproximado de 300 kcal, sin rangos de macros inventados. `nutritionTargets` dentro de una receta sustituye la referencia global. Los campos numéricos de objetivos son opcionales. `steps: []` muestra preparación pendiente.
+Cantidades actuales por ración: 30 g avena, 180 g leche desnatada, 125 g arándanos, 15 g miel, 15 g gelatina INKAFOODS, 5 g creatina, 10 g eritritol, 5 g canela y aproximadamente 62 g requesón Pastoret 0% (media tarrina). Cuatro raciones por defecto. Actualización del usuario tras varias preparaciones: la gelatina sustituye los anteriores 10 g de colágeno; no añadir ambos. Referencias nutricionales en foods.
 
-Referencias y supuestos en cada alimento y en `nutritionNote`: se asumen Pastoret 0%, colágeno HSN Raw bovino sin sabor y creatina pura. Colágeno estimado como proteína pura (400 kcal/100 g), no presentado como etiqueta verificada. Sin pasos ni tiempos inventados.
+Preparación: avena y leche 90 minutos en alta en Crock-Pot; canela, eritritol y gelatina al abrir; mezclar y repartir. Se mantiene el momento de incorporación anterior; el usuario no ha indicado un cambio de hidratación. Al consumir, microondas 2 minutos y después arándanos congelados, requesón y miel. Creatina al abrir junto a la gelatina; alternativa con el requesón al servir, sin duplicar dosis. Los tiempos no se multiplican con el selector. Objetivo aproximado de 300 kcal con flexibilidad; no ajustar ingredientes automáticamente para cuadrarlo.
 
-Preparación del porridge confirmada: avena y leche 90 minutos en alta en Crock-Pot; canela, eritritol y colágeno al abrir; mezclar y repartir. Al consumir, microondas 2 minutos y después arándanos congelados, requesón y miel por ración. Creatina: 5 g por ración, 20 g para las 4 raciones habituales. El usuario la añade al abrir, junto al colágeno. Se documenta como alternativa mezclarla con el requesón justo antes de comer; no usar ambos momentos para evitar duplicar la dosis. Los tiempos corresponden al método del usuario, no se multiplican con el selector.
-
-`polyols` es un desglose opcional dentro de `per100g`/`per100ml`, ya incluido en `carbs`. Se suma por separado para explicar el eritritol: 61,295 g hidratos/ración incluyendo 10 g polialcoholes; 51,295 g excluyéndolos. Las kcal se mantienen según cada fuente.
+`polyols` dentro de `per100g`/`per100ml` ya está incluido en `carbs`; se muestra por separado para explicar el eritritol. Se conserva el dato kcal de cada fuente, sin deducirlo de macros redondeados.
 
 ## Navegación y fotos
 

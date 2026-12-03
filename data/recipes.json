@@ -562,10 +562,10 @@
           "note": "Después de la cocción lenta"
         },
         {
-          "food": "collagen_hsn",
-          "quantity": 10,
+          "food": "gelatin_powder",
+          "quantity": 15,
           "unit": "g",
-          "grams": 10,
+          "grams": 15,
           "note": "Después de la cocción lenta"
         },
         {
@@ -573,27 +573,27 @@
           "quantity": 5,
           "unit": "g",
           "grams": 5,
-          "note": "Con el colágeno al terminar; alternativa: con el requesón al servir"
+          "note": "Con el gelatina al terminar; alternativa: con el requesón al servir"
         },
         {
           "food": "blueberries_frozen",
-          "quantity": 100,
-          "unit": "g",
-          "grams": 100,
-          "note": "Al servir, después del microondas"
-        },
-        {
-          "food": "pastoret_requeson",
           "quantity": 125,
           "unit": "g",
           "grams": 125,
           "note": "Al servir, después del microondas"
         },
         {
-          "food": "honey",
-          "quantity": 10,
+          "food": "pastoret_requeson",
+          "quantity": 62,
           "unit": "g",
-          "grams": 10,
+          "grams": 62,
+          "note": "Al servir, después del microondas"
+        },
+        {
+          "food": "honey",
+          "quantity": 15,
+          "unit": "g",
+          "grams": 15,
           "note": "Al servir, después del microondas"
         }
       ],
@@ -604,7 +604,7 @@
         },
         {
           "title": "Añade y mezcla",
-          "text": "Al terminar la cocción, abre la tapa y añade la canela, el eritritol y el colágeno hidrolizado. Remueve bien. En tu método habitual añades aquí también la creatina; como alternativa, puedes reservarla para mezclarla con el requesón justo al servir."
+          "text": "Al terminar la cocción, abre la tapa y añade la canela, el eritritol y la gelatina neutra en polvo. Remueve bien. En tu método habitual añades aquí también la creatina; como alternativa, puedes reservarla para mezclarla con el requesón justo al servir."
         },
         {
           "title": "Reparte en tuppers",
@@ -625,10 +625,11 @@
         },
         "notes": "Grasa lo más baja posible y algo de proteína, con flexibilidad."
       },
-      "nutritionNote": "Referencia: Pastoret 0%, creatina pura y colágeno HSN bovino sin sabor. El colágeno se estima en 400 kcal y 100 g de proteína por 100 g; el resto usa etiquetas y valores de referencia.",
+      "nutritionNote": "Referencia: Pastoret 0%, creatina pura y gelatina INKAFOODS 200 Bloom. Valores calculados según las etiquetas y referencias de cada ingrediente.",
       "preparationNotes": {
-        "creatine": "Método habitual confirmado: junto con el colágeno al abrir la Crock-Pot. Alternativa sugerida a petición del usuario: con el requesón, justo al consumir, para reducir exposición a calor, humedad durante almacenamiento y recalentamiento. No añadir dos veces. No se ha cuantificado la pérdida en esta receta.",
-        "source": "https://pubmed.ncbi.nlm.nih.gov/19635041/"
+        "creatine": "Método habitual confirmado: junto con la gelatina al abrir la Crock-Pot. Alternativa sugerida a petición del usuario: con el requesón, justo al consumir, para reducir exposición a calor, humedad durante almacenamiento y recalentamiento. No añadir dos veces. No se ha cuantificado la pérdida en esta receta.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/19635041/",
+        "update": "Actualización del usuario tras varias preparaciones: por ración, sustituir 10 g de colágeno por 15 g de gelatina, miel 15 g, arándanos 125 g y requesón aproximadamente 62 g (media tarrina). Se mantiene el momento de incorporación previo; no se ha especificado un cambio de método de hidratación."
       },
       "defaultServings": 4
     },

@@ -449,6 +449,72 @@
       "per100g": null,
       "source": "Receta del usuario",
       "notes": "Por ración: media cucharadita de pimentón dulce y sal al gusto. Aporte despreciable omitido."
+    },
+    "tomato": {
+      "name": "Tomate",
+      "per100g": {
+        "kcal": 22,
+        "protein": 1,
+        "carbs": 3.5,
+        "fat": 0.11
+      },
+      "source": "https://www.fen.org.es/MercadoAlimentosFEN/pdfs/tomate.pdf",
+      "notes": "FEN por 100 g comestibles crudos."
+    },
+    "razor_clams_canned": {
+      "name": "Navajuelas al natural",
+      "per100g": {
+        "kcal": 50,
+        "protein": 11,
+        "carbs": 0,
+        "fat": 0
+      },
+      "source": "Datos aproximados del usuario",
+      "notes": "50 kcal y aproximadamente 11 g proteína por 100 g. Hidratos y grasa aproximados a cero por descripción casi todo proteína; etiqueta pendiente. Lata 70 g de parte comestible como cantidad inicial."
+    },
+    "sardines_salad": {
+      "name": "Sardinillas escurridas",
+      "per100g": {
+        "kcal": 230.76923076923075,
+        "protein": 23,
+        "carbs": 0,
+        "fat": 12
+      },
+      "source": "https://supermercado.eroski.es/es/productdetail/2294171-sardina-en-aceite-de-oliva-35-piezas-eroski-lata-115-g/",
+      "notes": "Referencia provisional: energía aportada por el usuario 150 kcal por 65 g escurridos. P/H/G tomados como aproximación de otra conserva de sardinas Eroski (23/0/12 por 100 g); NO es una etiqueta confirmada de sus sardinillas ni se han ajustado macros para cuadrar kcal. Marca Eroski inferida de Leroyski. Sustituir con etiqueta exacta."
+    },
+    "apple_vinegar": {
+      "name": "Vinagre de manzana",
+      "per100g": {
+        "kcal": 21,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0
+      },
+      "source": "https://supermercado.eroski.es/es/productdetail/16072951-vinagre-de-manzana-veritas-botella-75-cl/",
+      "notes": "Estimación energética 21 kcal/100 ml, aproximada a 100 g. Macros estimados despreciables; ficha web presenta hidratos incompatibles con kcal y no se copian. Marca del usuario no indicada."
+    },
+    "psyllium": {
+      "name": "Psyllium",
+      "per100g": {
+        "kcal": 194,
+        "protein": 0.8,
+        "carbs": 2.17,
+        "fat": 0.24
+      },
+      "source": "https://mapryser.eco/pluginAppObj/pluginAppObj_1494_31/A00866-PSYLLIUM-C-SCARA-99--ECOL-GICO-2023.05.31.pdf",
+      "notes": "Referencia genérica de cáscara 99% Mapryser; marca del usuario desconocida. 90 g fibra/100 g, no incluida en hidratos disponibles. La fibra aporta energía, no tratarlo como 0 kcal."
+    },
+    "dates": {
+      "name": "Dátiles sin hueso",
+      "per100g": {
+        "kcal": 287,
+        "protein": 2.5,
+        "carbs": 67,
+        "fat": 0.5
+      },
+      "source": "https://nutri.tools/bedca/",
+      "notes": "Referencia genérica de dátil, tabla BEDCA reproducida por Nutri.tools. Valores por 100 g comestibles sin hueso; variedad/marca no especificadas. Consultada para calcular cantidad orientativa hasta 600 kcal."
     }
   },
   "recipes": [
@@ -1194,6 +1260,92 @@
         "amounts": "Cantidades recibidas por UNA ración y guardadas sin dividir; defaultServings 4. Caldo 350–400 ml, valor editable inicial 375 ml. Reserva aproximada de un quinto: 75 ml por ración con el valor inicial. No duplicar caldo ni ingredientes.",
         "estimates": "Pesos orientativos añadidos para calcular: media cebolla pequeña 50 g, cuarto de puerro 25 g, diente de ajo pelado 4 g. Referencias FEN; puerro como referencia para la alternativa cebolleta. No son pesos confirmados por el usuario. Especias agrupadas en dos entradas según su momento de uso, negligibleNutrition true.",
         "method": "Resumen en cuatro pasos del método aportado; hidratación 5–10 min, cocción 25–35 + 15–20 min, reposo 3–5 min. Tiempos no escalables. Total orientativo del usuario 45–60 min. Preferir recordatorios breves, sin obviedades, en futuras recetas.",
+        "photo": "Pendiente de foto del plato."
+      }
+    },
+    {
+      "id": "ensalada-zanahoria-datiles",
+      "title": "Ensalada de zanahoria y dátiles",
+      "description": "Zanahoria en tiras, tomate y conservas, con dátiles para completar la comida.",
+      "category": "Comida",
+      "photo": null,
+      "defaultServings": 1,
+      "weightBasis": "Verduras crudas de parte comestible, conservas escurridas y dátiles sin hueso.",
+      "ingredients": [
+        {
+          "food": "carrot",
+          "quantity": 150,
+          "unit": "g",
+          "grams": 150,
+          "note": ""
+        },
+        {
+          "food": "tomato",
+          "quantity": 50,
+          "unit": "g",
+          "grams": 50,
+          "note": ""
+        },
+        {
+          "food": "razor_clams_canned",
+          "quantity": 70,
+          "unit": "g",
+          "grams": 70,
+          "note": "≈1 lata; o conserva similar al natural"
+        },
+        {
+          "food": "sardines_salad",
+          "quantity": 65,
+          "unit": "g",
+          "grams": 65,
+          "note": "≈1 lata escurrida · 150 kcal; macros orientativos"
+        },
+        {
+          "food": "apple_vinegar",
+          "quantity": 10,
+          "unit": "g",
+          "grams": 10,
+          "note": ""
+        },
+        {
+          "food": "yeast",
+          "quantity": 15,
+          "unit": "g",
+          "grams": 15,
+          "note": ""
+        },
+        {
+          "food": "psyllium",
+          "quantity": 3,
+          "unit": "g",
+          "grams": 3,
+          "note": ""
+        },
+        {
+          "food": "oil",
+          "quantity": 5,
+          "unit": "g",
+          "grams": 5,
+          "note": ""
+        },
+        {
+          "food": "dates",
+          "quantity": 83,
+          "unit": "g",
+          "grams": 83,
+          "note": "Sin hueso · cantidad orientativa para rondar 600 kcal"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepara y mezcla",
+          "text": "Haz tiras de zanahoria con el pelador. Añade el tomate, las navajuelas y las sardinillas escurridas, el vinagre, la levadura, el psyllium y el aceite. Mezcla y acompaña con los dátiles."
+        }
+      ],
+      "preparationNotes": {
+        "amounts": "Cantidades interpretadas por una ración; defaultServings 1. Conservas: navajuelas 70 g y sardinillas 65 g escurridas. Se mantienen las 150 kcal por lata de sardinillas del usuario, sin reemplazarlas por la energía de otro producto.",
+        "nutrition": "Referencias orientativas documentadas en foods. P/H/G de sardinillas provisionales de una conserva distinta Eroski, etiqueta exacta pendiente. Navajuelas 50 kcal y 11 P/100 g aportados; resto de macros despreciables estimados. Vinagre con macros despreciables estimados; psyllium con referencia de fibra Mapryser. No presentar el cálculo de macros como etiqueta verificada.",
+        "dates": "Base sin dátiles 363.02 kcal. Con dátil genérico 287 kcal/100 g: (600-363.02)/2.87 = 82.57 g, redondeados a 83 g. Ajustar si cambia la etiqueta de dátiles o conservas. No vincular automáticamente dátiles a otras cantidades al editar.",
         "photo": "Pendiente de foto del plato."
       }
     }

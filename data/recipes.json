@@ -1268,7 +1268,7 @@
       "title": "Ensalada de zanahoria y dátiles",
       "description": "Zanahoria en tiras, tomate y conservas, con dátiles para completar la comida.",
       "category": "Comida",
-      "photo": null,
+      "photo": "photos/ensalada-zanahoria-datiles.png",
       "defaultServings": 1,
       "weightBasis": "Verduras crudas de parte comestible, conservas escurridas y dátiles sin hueso.",
       "ingredients": [
@@ -1346,7 +1346,7 @@
         "amounts": "Cantidades por una ración; defaultServings 1. Navajuelas 70 g, sardinillas Eroski 65 g escurridas. Valores actualizados de sardinillas aportados por usuario, interpretados por 100 g escurridos: lata 156 kcal.",
         "nutrition": "Sardinillas actualizadas con valores aproximados aportados por usuario, interpretados por 100 g. Resto de referencias en foods: navajuelas 50 kcal y 11 P/100 g, hidratos/grasa estimados despreciables; vinagre con macros despreciables estimados; psyllium Mapryser.",
         "dates": "Base sin dátiles 369.02 kcal. Dátiles 287 kcal/100 g: (600-369.02)/2.87 = 80.48 g; guardados 80,5 g. No vincular automáticamente dátiles a otras cantidades al editar.",
-        "photo": "Pendiente de foto del plato."
+        "photo": "Foto del plato aportada por el usuario el 2026-12-03, visible en portada y ficha."
       }
     }
   ],

@@ -475,13 +475,13 @@
     "sardines_salad": {
       "name": "Sardinillas escurridas",
       "per100g": {
-        "kcal": 230.76923076923075,
-        "protein": 23,
-        "carbs": 0,
-        "fat": 12
+        "kcal": 240,
+        "protein": 21.2,
+        "carbs": 0.4,
+        "fat": 16.5
       },
-      "source": "https://supermercado.eroski.es/es/productdetail/2294171-sardina-en-aceite-de-oliva-35-piezas-eroski-lata-115-g/",
-      "notes": "Referencia provisional: energía aportada por el usuario 150 kcal por 65 g escurridos. P/H/G tomados como aproximación de otra conserva de sardinas Eroski (23/0/12 por 100 g); NO es una etiqueta confirmada de sus sardinillas ni se han ajustado macros para cuadrar kcal. Marca Eroski inferida de Leroyski. Sustituir con etiqueta exacta."
+      "source": "Valores aproximados aportados por el usuario para sardinillas en aceite de oliva Eroski",
+      "notes": "Interpretados por 100 g de producto escurrido: 240 kcal, 21,2 g proteína, 16,5 g grasa (3,3 g saturada), 0,4 g hidratos (azúcares aproximadamente 0), 1 g sal. Lata de 65 g escurridos. Sustituye la referencia provisional de otra conserva y las anteriores 150 kcal aproximadas por lata."
     },
     "apple_vinegar": {
       "name": "Vinagre de manzana",
@@ -1298,7 +1298,7 @@
           "quantity": 65,
           "unit": "g",
           "grams": 65,
-          "note": "≈1 lata escurrida · 150 kcal; macros orientativos"
+          "note": "≈1 lata escurrida de 65 g"
         },
         {
           "food": "apple_vinegar",
@@ -1330,9 +1330,9 @@
         },
         {
           "food": "dates",
-          "quantity": 83,
+          "quantity": 80.5,
           "unit": "g",
-          "grams": 83,
+          "grams": 80.5,
           "note": "Sin hueso · cantidad orientativa para rondar 600 kcal"
         }
       ],
@@ -1343,9 +1343,9 @@
         }
       ],
       "preparationNotes": {
-        "amounts": "Cantidades interpretadas por una ración; defaultServings 1. Conservas: navajuelas 70 g y sardinillas 65 g escurridas. Se mantienen las 150 kcal por lata de sardinillas del usuario, sin reemplazarlas por la energía de otro producto.",
-        "nutrition": "Referencias orientativas documentadas en foods. P/H/G de sardinillas provisionales de una conserva distinta Eroski, etiqueta exacta pendiente. Navajuelas 50 kcal y 11 P/100 g aportados; resto de macros despreciables estimados. Vinagre con macros despreciables estimados; psyllium con referencia de fibra Mapryser. No presentar el cálculo de macros como etiqueta verificada.",
-        "dates": "Base sin dátiles 363.02 kcal. Con dátil genérico 287 kcal/100 g: (600-363.02)/2.87 = 82.57 g, redondeados a 83 g. Ajustar si cambia la etiqueta de dátiles o conservas. No vincular automáticamente dátiles a otras cantidades al editar.",
+        "amounts": "Cantidades por una ración; defaultServings 1. Navajuelas 70 g, sardinillas Eroski 65 g escurridas. Valores actualizados de sardinillas aportados por usuario, interpretados por 100 g escurridos: lata 156 kcal.",
+        "nutrition": "Sardinillas actualizadas con valores aproximados aportados por usuario, interpretados por 100 g. Resto de referencias en foods: navajuelas 50 kcal y 11 P/100 g, hidratos/grasa estimados despreciables; vinagre con macros despreciables estimados; psyllium Mapryser.",
+        "dates": "Base sin dátiles 369.02 kcal. Dátiles 287 kcal/100 g: (600-369.02)/2.87 = 80.48 g; guardados 80,5 g. No vincular automáticamente dátiles a otras cantidades al editar.",
         "photo": "Pendiente de foto del plato."
       }
     }

@@ -1421,7 +1421,7 @@
       "title": "Pan con huevo",
       "description": "Desayuno sencillo.",
       "category": "Desayuno",
-      "photo": null,
+      "photo": "photos/pan-con-huevo.jpg",
       "defaultServings": 1,
       "ingredients": [
         {
@@ -1458,7 +1458,8 @@
         }
       },
       "preparationNotes": {
-        "amounts": "Cantidades por una ración. Pan genérico de barra; huevos estimados a 50 g sin cáscara por unidad. Foto pendiente. Método breve propuesto, sin especificar tostado ni tipo de cocción del huevo."
+        "amounts": "Cantidades por una ración. Pan genérico de barra; huevos estimados a 50 g sin cáscara por unidad. Foto pendiente. Método breve propuesto, sin especificar tostado ni tipo de cocción del huevo.",
+        "photo": "Foto aportada por el usuario, visible en portada y ficha."
       }
     }
   ],

@@ -103,3 +103,5 @@ Una ración por defecto, un solo paso. 150 g zanahoria, 50 g tomate, 70 g navaju
 ## Pan con tomate y pan con huevo · Desayuno
 
 Una ración por defecto y un solo paso cada uno. Pan con tomate: 80 g pan de barra, 200 g tomate y 7 g AOVE. Pan con huevo: 60 g pan, dos huevos estimados como 100 g comestibles sin cáscara y 2 g AOVE. Pan y huevo con referencias genéricas FEN registradas en foods. Fotos pendientes. Cantidades por ración, editables y escalables; no asumir tamaño exacto de huevo ni añadir ingredientes.
+
+Foto de pan con huevo aportada por el usuario: `photos/pan-con-huevo.jpg`, visible en portada y ficha. La foto de pan con tomate sigue pendiente.

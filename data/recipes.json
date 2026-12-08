@@ -515,6 +515,28 @@
       },
       "source": "https://nutri.tools/bedca/",
       "notes": "Referencia genérica de dátil, tabla BEDCA reproducida por Nutri.tools. Valores por 100 g comestibles sin hueso; variedad/marca no especificadas. Consultada para calcular cantidad orientativa hasta 600 kcal."
+    },
+    "white_bread": {
+      "name": "Pan de barra",
+      "per100g": {
+        "kcal": 277,
+        "protein": 7.8,
+        "carbs": 58,
+        "fat": 1
+      },
+      "source": "https://www.fen.org.es/MercadoAlimentosFEN/pdfs/panblanco.pdf",
+      "notes": "Referencia genérica FEN pan blanco de trigo; marca y composición exacta del pan no especificadas."
+    },
+    "whole_egg": {
+      "name": "Huevo",
+      "per100g": {
+        "kcal": 150,
+        "protein": 12.5,
+        "carbs": 0,
+        "fat": 11.1
+      },
+      "source": "https://www.fen.org.es/MercadoAlimentosFEN/pdfs/huevos.pdf",
+      "notes": "FEN por 100 g comestibles sin cáscara. Hidratos en trazas aproximados a cero. Se estiman 50 g comestibles por huevo; ajustar al peso real."
     }
   },
   "recipes": [
@@ -1347,6 +1369,96 @@
         "nutrition": "Sardinillas actualizadas con valores aproximados aportados por usuario, interpretados por 100 g. Resto de referencias en foods: navajuelas 50 kcal y 11 P/100 g, hidratos/grasa estimados despreciables; vinagre con macros despreciables estimados; psyllium Mapryser.",
         "dates": "Base sin dátiles 369.02 kcal. Dátiles 287 kcal/100 g: (600-369.02)/2.87 = 80.48 g; guardados 80,5 g. No vincular automáticamente dátiles a otras cantidades al editar.",
         "photo": "Foto del plato aportada por el usuario el 2026-12-03, visible en portada y ficha."
+      }
+    },
+    {
+      "id": "pan-con-tomate",
+      "title": "Pan con tomate",
+      "description": "Desayuno sencillo.",
+      "category": "Desayuno",
+      "photo": null,
+      "defaultServings": 1,
+      "ingredients": [
+        {
+          "food": "white_bread",
+          "quantity": 80,
+          "unit": "g",
+          "grams": 80,
+          "note": ""
+        },
+        {
+          "food": "tomato",
+          "quantity": 200,
+          "unit": "g",
+          "grams": 200,
+          "note": ""
+        },
+        {
+          "food": "oil",
+          "quantity": 7,
+          "unit": "g",
+          "grams": 7,
+          "note": "AOVE"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepara y sirve",
+          "text": "Pon el tomate sobre el pan y añade el AOVE."
+        }
+      ],
+      "nutritionTargets": {
+        "perServing": {
+          "kcal": 300
+        }
+      },
+      "preparationNotes": {
+        "amounts": "Cantidades por una ración. Pan genérico de barra; huevos estimados a 50 g sin cáscara por unidad. Foto pendiente. Método breve propuesto, sin especificar tostado ni tipo de cocción del huevo."
+      }
+    },
+    {
+      "id": "pan-con-huevo",
+      "title": "Pan con huevo",
+      "description": "Desayuno sencillo.",
+      "category": "Desayuno",
+      "photo": null,
+      "defaultServings": 1,
+      "ingredients": [
+        {
+          "food": "white_bread",
+          "quantity": 60,
+          "unit": "g",
+          "grams": 60,
+          "note": ""
+        },
+        {
+          "food": "whole_egg",
+          "quantity": 100,
+          "unit": "g",
+          "grams": 100,
+          "note": "≈2 huevos por ración, sin cáscara"
+        },
+        {
+          "food": "oil",
+          "quantity": 2,
+          "unit": "g",
+          "grams": 2,
+          "note": "AOVE"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Prepara y sirve",
+          "text": "Prepara los huevos con el AOVE y sírvelos con el pan."
+        }
+      ],
+      "nutritionTargets": {
+        "perServing": {
+          "kcal": 300
+        }
+      },
+      "preparationNotes": {
+        "amounts": "Cantidades por una ración. Pan genérico de barra; huevos estimados a 50 g sin cáscara por unidad. Foto pendiente. Método breve propuesto, sin especificar tostado ni tipo de cocción del huevo."
       }
     }
   ],

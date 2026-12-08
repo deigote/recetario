@@ -99,3 +99,7 @@ Caldo editable de 375 ml (rango dado 350–400 ml), reserva de un quinto para hi
 ## Ensalada de zanahoria y dátiles · Comida
 
 Una ración por defecto, un solo paso. 150 g zanahoria, 50 g tomate, 70 g navajuelas, 65 g sardinillas escurridas, 10 g vinagre de manzana, 15 g levadura HSN, 3 g psyllium, 5 g aceite y 80,5 g dátiles sin hueso para rondar 600 kcal. Foto del plato aportada por el usuario: `photos/ensalada-zanahoria-datiles.png`, visible en portada y ficha. Sardinillas Eroski actualizadas con valores aproximados aportados por usuario, interpretados por 100 g escurridos: 240 kcal, 21,2 P, 0,4 H, 16,5 G. La lata aporta 156 kcal y sustituye los anteriores valores provisionales. Base 369,02 kcal; dátiles a 287 kcal/100 g: 80,48 g, redondeados a 80,5 g. No confundir escurrido con peso neto ni sumar aceite de lata aparte. Datos de navajuelas del usuario, hidratos/grasa estimados despreciables; restantes fuentes en foods. No recalcular automáticamente dátiles al editar otros ingredientes.
+
+## Pan con tomate y pan con huevo · Desayuno
+
+Una ración por defecto y un solo paso cada uno. Pan con tomate: 80 g pan de barra, 200 g tomate y 7 g AOVE. Pan con huevo: 60 g pan, dos huevos estimados como 100 g comestibles sin cáscara y 2 g AOVE. Pan y huevo con referencias genéricas FEN registradas en foods. Fotos pendientes. Cantidades por ración, editables y escalables; no asumir tamaño exacto de huevo ni añadir ingredientes.
